@@ -1,0 +1,30 @@
+[
+  {
+    "id": 4,
+    "cong_ty": "Hạt Mầm Data",
+    "vi_tri": "Data Analyst Intern",
+    "hinh_thuc": "hybrid",
+    "thanh_pho": "TP.HCM",
+    "ky_nang": [
+      "SQL",
+      "Python",
+      "Excel"
+    ],
+    "nam_hoc_toi_thieu": 2
+  },
+  {
+    "id": 7,
+    "cong_ty": "Mây Xanh Tech",
+    "vi_tri": "Backend Intern",
+    "hinh_thuc": "hybrid",
+    "thanh_pho": "TP.HCM",
+    "ky_nang": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker",
+      "Git"
+    ],
+    "nam_hoc_toi_thieu": 3
+  }
+]

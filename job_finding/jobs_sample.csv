@@ -1,0 +1,9 @@
+id,cong_ty,vi_tri,hinh_thuc,thanh_pho,ky_nang,nam_hoc_toi_thieu
+1,Mây Xanh Tech,AI Engineer Intern,onsite,TP.HCM,Python;LLM;RAG;Git,3
+2,Sóng Số,Prompt Engineer Intern,remote,Hà Nội,Prompt engineering;Python;Tiếng Anh,1
+3,Cánh Diều AI,AI Agent Tester Intern,remote,TP.HCM,Python;Testing;LLM;Git,1
+4,Hạt Mầm Data,Data Analyst Intern,hybrid,TP.HCM,SQL;Python;Excel,2
+5,Đèn Lồng Labs,ML Engineer Intern,onsite,Đà Nẵng,Python;PyTorch;Machine learning,4
+6,Thuyền Giấy Soft,QA Intern,remote,TP.HCM,Testing;SQL;Tiếng Anh,1
+7,Mây Xanh Tech,Backend Intern,hybrid,TP.HCM,Python;FastAPI;SQL;Docker;Git,3
+8,Ngọn Hải Đăng,AI Application Intern,remote,Cần Thơ,Python;LLM;FastAPI;Git,2
