@@ -15,3 +15,12 @@ store them in SQLite, and measure extraction accuracy on a hand-labeled test set
 
 - `remote_jobs.json`, `hybrid_jobs.json`: filtered postings
 - Skill counts and the top skills, printed to the terminal
+
+## Implementations
+
+| File | Approach |
+|---|---|
+| `job_finding/job_analyzer.py` | Pure Python (csv, loops, dict) |
+| `job_finding/analyze_pandas.py` | pandas (same pipeline in ~half the code) |
+
+Both produce the same results; the pure-Python version shows what pandas does under the hood.

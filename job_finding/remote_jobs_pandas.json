@@ -1,0 +1,56 @@
+[
+  {
+    "id":2,
+    "cong_ty":"Sóng Số",
+    "vi_tri":"Prompt Engineer Intern",
+    "hinh_thuc":"remote",
+    "thanh_pho":"Hà Nội",
+    "ky_nang":[
+      "Prompt engineering",
+      "Python",
+      "Tiếng Anh"
+    ],
+    "nam_hoc_toi_thieu":1
+  },
+  {
+    "id":3,
+    "cong_ty":"Cánh Diều AI",
+    "vi_tri":"AI Agent Tester Intern",
+    "hinh_thuc":"remote",
+    "thanh_pho":"TP.HCM",
+    "ky_nang":[
+      "Python",
+      "Testing",
+      "LLM",
+      "Git"
+    ],
+    "nam_hoc_toi_thieu":1
+  },
+  {
+    "id":6,
+    "cong_ty":"Thuyền Giấy Soft",
+    "vi_tri":"QA Intern",
+    "hinh_thuc":"remote",
+    "thanh_pho":"TP.HCM",
+    "ky_nang":[
+      "Testing",
+      "SQL",
+      "Tiếng Anh"
+    ],
+    "nam_hoc_toi_thieu":1
+  },
+  {
+    "id":8,
+    "cong_ty":"Ngọn Hải Đăng",
+    "vi_tri":"AI Application Intern",
+    "hinh_thuc":"remote",
+    "thanh_pho":"Cần Thơ",
+    "ky_nang":[
+      "Python",
+      "LLM",
+      "FastAPI",
+      "Git"
+    ],
+    "nam_hoc_toi_thieu":2
+  }
+]
