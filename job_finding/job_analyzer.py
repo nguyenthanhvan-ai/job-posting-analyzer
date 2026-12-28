@@ -44,7 +44,7 @@ def lay_so_lan(cap):
 
 def top_skills(dem, n):
     cac_cap = list(dem.items())
-    cac_cap.sort(key=lay_so_lan, reverse=True)
+    cac_cap.sort(key=lay_so_lan, reverse=True) # dao nguoc 
     return cac_cap[:n]
 
 if __name__ == "__main__":
